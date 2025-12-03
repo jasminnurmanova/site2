@@ -1,0 +1,6 @@
+<h1>News in {{ category.type }}</h1>
+
+{% for n in news %}
+    <h2><a href="{% url 'detail' n.pk %}">{{ n.title }}</a></h2>
+    <hr>
+{% endfor %}

@@ -1,0 +1,9 @@
+<h1>Welcome!</h1>
+<hr>
+<h2>News page</h2>
+
+{% for category in categories %}
+    <h3>
+        <a href="{% url 'news' category.pk %}">{{ category.type }}</a>
+    </h3>
+{% endfor %}
